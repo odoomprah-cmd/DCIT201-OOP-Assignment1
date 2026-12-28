@@ -10,13 +10,6 @@
 
 This repository contains my solutions to Assignment 1. The assignment demonstrates object-oriented programming concepts in Java, including encapsulation,inheritance,polimophism and abstruction.
 
-## Project Structure
-
-- Question1 – MoMoWallet system
-- Question2 – To be added
-- Question3 – To be added
-- Question4 – To be added
-
 ## Technologies Used
 
 - Java
